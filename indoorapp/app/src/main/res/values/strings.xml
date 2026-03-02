@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">indoorapp</string>
+    <string name="welcom_to_delivery_app">Welcom to Delivery APP</string>
+    <string name="enjoy_delicious_moments">Enjoy Delicious Moments</string>
+    <string name="order_easily_and_get_served_by_our_smart_delivery_robot">Order easily and get served by our smart delivery robot</string>
+    <string name="good_morning">Good Morning</string>
+    <string name="ice_drink">Ice Drink</string>
+    <string name="arma">ARMA  Embedded</string>
+</resources>
