@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="indoorbot"> 
+  <link
+    name="lidar_Link">
+    <inertial>
+      <origin
+        xyz="0.00676565343137614 8.15365253076517E-05 -0.00728575153148103"
+        rpy="0 0 0" />
+      <mass
+        value="1.32500692137344" />
+      <inertia
+        ixx="0.000608599300773375"
+        ixy="-9.5885684969098E-06"
+        ixz="0.000158240667029527"
+        iyy="0.000950196831316632"
+        iyz="9.62736658501962E-07"
+        izz="0.00108767494555445" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/lidar_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/lidar_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lidar_joint"
+    type="fixed">
+    <origin
+      xyz="0.17873 -0.0033628 0.54265"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="lidar_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+<link
+    name="imu_Link">
+    <inertial>
+      <origin
+        xyz="-0.000170583314908698 1.06958168894639E-07 -0.000800201398000189"
+        rpy="0 0 0" />
+      <mass
+        value="0.000704900526624759" />
+      <inertia
+        ixx="3.83873294825756E-08"
+        ixy="1.45880047187843E-13"
+        ixz="9.69071990113878E-13"
+        iyy="1.37415970427094E-08"
+        iyz="1.59239956920075E-14"
+        izz="5.18285395906044E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/imu_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.666666666666667 0.698039215686274 0.768627450980392 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/imu_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="imu_joint"
+    type="fixed">
+    <origin
+      xyz="0.078927 0.0042078 -0.0674"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="imu_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="camera_Link">
+    <inertial>
+      <origin
+        xyz="-0.000266162391043788 7.97954171367216E-06 -0.00248463694260082"
+        rpy="0 0 0" />
+      <mass
+        value="0.00112256213787233" />
+      <inertia
+        ixx="8.67689610181408E-08"
+        ixy="-1.91590461139757E-12"
+        ixz="-2.91363135237904E-09"
+        iyy="4.64228211823816E-08"
+        iyz="-1.75641484710985E-11"
+        izz="4.21376575015443E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/camera_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/camera_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="camera_joint"
+    type="fixed">
+    <origin
+      xyz="0.22839 0.0016944 0.0464"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="camera_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>

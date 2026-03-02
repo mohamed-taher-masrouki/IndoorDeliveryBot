@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+  <!-- تحميل نموذج URDF -->
+  <param name="robot_description" command="$(find xacro)/xacro --inorder '$(find myrobot_description)/urdf/robot.xacro'" />
+
+  <node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher">
+    <param name="use_gui" value="false"/>
+  </node>
+  <!-- نشر حالة الروبوت -->
+   <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher"/>
+
+  <!-- joint_state_publisher - يلزم كان اذا تحب تقرا joints من الروبوت respawn="false" output="screen" -->
+  
+  
+</launch>

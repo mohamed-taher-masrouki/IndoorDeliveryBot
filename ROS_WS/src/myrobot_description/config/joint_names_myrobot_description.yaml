@@ -1,0 +1,1 @@
+controller_joint_names: ['', 'right_wheel_joint', 'left_wheel_joint', 'castor_top_right_joint', 'castor_top_right_wheel_joint', 'castor_buttom_right_joint', 'castor_buttom_right_wheel_joint', 'castor_buttom_left_joint', 'castor_buttom_left_wheel_joint', 'castor_top_left_joint', 'castor_top_left_wheel_joint', ]

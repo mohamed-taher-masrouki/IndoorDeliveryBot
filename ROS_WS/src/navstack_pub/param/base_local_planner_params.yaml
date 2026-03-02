@@ -1,0 +1,37 @@
+TrajectoryPlannerROS:
+  # Robot velocity limits
+  max_vel_x: 0.5           # vitesse linéaire max (m/s)
+  min_vel_x: 0.0
+  max_vel_theta: 3.0       # vitesse angulaire max (rad/s)
+  min_vel_theta: -3.0
+  acc_lim_x: 0.5           # accélération linéaire limite
+  acc_lim_theta: 1.0       # accélération angulaire limite
+  acc_lim_y: 0.0
+
+  # Simulation settings
+  sim_time: 1.0            # temps de simulation réduit
+  sim_granularity: 0.05    # pas de simulation légèrement plus gros
+  angular_sim_granularity: 0.05
+  vx_samples: 3            # moins de trajectoires linéaires
+  vtheta_samples: 20       # moins de trajectoires angulaires
+
+  # Goal tolerance
+  yaw_goal_tolerance: 0.1
+  xy_goal_tolerance: 0.05
+  latch_xy_goal_tolerance: true
+
+  # Trajectory scoring weights
+  path_distance_bias: 32.0
+  goal_distance_bias: 24.0
+  occdist_scale: 0.02      # réduire un peu l’influence des obstacles
+  forward_point_distance: 0.325
+  meter_scoring: true
+  # Oscillation prevention
+  oscillation_reset_dist: 0.05
+
+  # Debug/logging
+  publish_traj_pc: false
+
+  
+
+

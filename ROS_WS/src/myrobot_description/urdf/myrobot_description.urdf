@@ -1,0 +1,736 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="myrobot_description">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.0052442 0.00010803 0.12326"
+        rpy="0 0 0" />
+      <mass
+        value="3.8043" />
+      <inertia
+        ixx="0.03697"
+        ixy="2.4888E-05"
+        ixz="1.2006E-07"
+        iyy="0.055489"
+        iyz="-2.2591E-06"
+        izz="0.081308" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="right_wheel">
+    <inertial>
+      <origin
+        xyz="9.74959986632662E-07 0.00438000149099951 -9.70679384315609E-07"
+        rpy="0 0 0" />
+      <mass
+        value="0.0969375312302896" />
+      <inertia
+        ixx="5.99983478738023E-05"
+        ixy="-7.22877104899501E-10"
+        ixz="2.07376302358326E-09"
+        iyy="0.00010796850286202"
+        iyz="9.97737641596136E-10"
+        izz="6.00011789224301E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/right_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/right_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="0.0051045 -0.1735 -0.05299"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="right_wheel" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="left_wheel">
+    <inertial>
+      <origin
+        xyz="1.51870697284728E-06 -0.00608297119514561 9.25544782481857E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.0969375311952337" />
+      <inertia
+        ixx="5.99972200420995E-05"
+        ixy="1.06816491739026E-09"
+        ixz="1.144889227012E-10"
+        iyy="0.00010796850286887"
+        iyz="6.0459014439812E-10"
+        izz="6.00023068648989E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/left_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/left_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="0.0050852 0.17561 -0.053"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="left_wheel" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="castor_top_right">
+    <inertial>
+      <origin
+        xyz="-0.000130630806535768 -0.0157081023152289 -0.0251046857166163"
+        rpy="0 0 0" />
+      <mass
+        value="0.00836767338699107" />
+      <inertia
+        ixx="1.20600074550281E-06"
+        ixy="6.3577601011312E-09"
+        ixz="2.2333682811687E-08"
+        iyy="1.96116049361558E-06"
+        iyz="-2.9150347940439E-07"
+        izz="1.63945296212342E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_top_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_top_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="castor_top_right_joint"
+    type="continuous">
+    <origin
+      xyz="0.22447 -0.15725 -0.0285"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="castor_top_right" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="castor_top_right_wheel">
+    <inertial>
+      <origin
+        xyz="1.53710377759353E-13 1.8934853684982E-13 -1.66533453693773E-15"
+        rpy="0 0 0" />
+      <mass
+        value="0.0265978599796833" />
+      <inertia
+        ixx="5.01261813754758E-06"
+        ixy="-2.19597541339177E-08"
+        ixz="1.85288457211878E-22"
+        iyy="8.6137823883439E-06"
+        iyz="-5.61159327555974E-21"
+        izz="5.012484232833E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_top_right_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_top_right_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="castor_top_right_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="0.00015913 -0.026096 -0.043994"
+      rpy="0 0 -1.5708" />
+    <parent
+      link="castor_top_right" />
+    <child
+      link="castor_top_right_wheel" />
+    <axis
+      xyz="-0.0060976 0.99998 0" />
+  </joint>
+  <link
+    name="castor_buttom_right">
+    <inertial>
+      <origin
+        xyz="-0.000130630806535748 -0.0157081023152317 -0.0251046857166173"
+        rpy="0 0 0" />
+      <mass
+        value="0.00836767338699106" />
+      <inertia
+        ixx="1.2060007455028E-06"
+        ixy="6.35776010113253E-09"
+        ixz="2.23336828116856E-08"
+        iyy="1.96116049361558E-06"
+        iyz="-2.91503479404391E-07"
+        izz="1.63945296212342E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_buttom_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_buttom_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="castor_buttom_right_joint"
+    type="continuous">
+    <origin
+      xyz="-0.21429 -0.15725 -0.0285"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="castor_buttom_right" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="castor_buttom_right_wheel">
+    <inertial>
+      <origin
+        xyz="1.56485935320916E-13 1.89459559152283E-13 -2.55351295663786E-15"
+        rpy="0 0 0" />
+      <mass
+        value="0.0265978599796833" />
+      <inertia
+        ixx="5.01261813754758E-06"
+        ixy="-2.19597541339185E-08"
+        ixz="-2.91167575618666E-22"
+        iyy="8.6137823883439E-06"
+        iyz="-7.41153828847513E-22"
+        izz="5.012484232833E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_buttom_right_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_buttom_right_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="castor_buttom_right_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="0.00015913 -0.026096 -0.043994"
+      rpy="0 0 -1.5708" />
+    <parent
+      link="castor_buttom_right" />
+    <child
+      link="castor_buttom_right_wheel" />
+    <axis
+      xyz="-0.0060976 0.99998 0" />
+  </joint>
+  <link
+    name="castor_buttom_left">
+    <inertial>
+      <origin
+        xyz="0.000130630806850718 0.0157081023149234 -0.0251046857166167"
+        rpy="0 0 0" />
+      <mass
+        value="0.00836767338699107" />
+      <inertia
+        ixx="1.2060007455028E-06"
+        ixy="6.35776010113237E-09"
+        ixz="-2.23336828116883E-08"
+        iyy="1.96116049361558E-06"
+        iyz="2.91503479404392E-07"
+        izz="1.63945296212342E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_buttom_left.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_buttom_left.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="castor_buttom_left_joint"
+    type="continuous">
+    <origin
+      xyz="-0.21429 0.15767 -0.0285"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="castor_buttom_left" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="castor_buttom_left_wheel">
+    <inertial>
+      <origin
+        xyz="-1.51934020919953E-13 -1.25288668328949E-13 -2.1094237467878E-15"
+        rpy="0 0 0" />
+      <mass
+        value="0.0265978599796834" />
+      <inertia
+        ixx="5.01261813754758E-06"
+        ixy="-2.19597541339064E-08"
+        ixz="1.58818677610181E-22"
+        iyy="8.61378238834391E-06"
+        iyz="-1.68877193858826E-20"
+        izz="5.01248423283301E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_buttom_left_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_buttom_left_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="castor_buttom_left_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="-0.00015913 0.026096 -0.043994"
+      rpy="0 0 1.5708" />
+    <parent
+      link="castor_buttom_left" />
+    <child
+      link="castor_buttom_left_wheel" />
+    <axis
+      xyz="-0.0060976 0.99998 0" />
+  </joint>
+  <link
+    name="castor_top_left">
+    <inertial>
+      <origin
+        xyz="0.000130630806850662 0.0157081023149234 -0.0251046857166168"
+        rpy="0 0 0" />
+      <mass
+        value="0.00836767338699107" />
+      <inertia
+        ixx="1.20600074550281E-06"
+        ixy="6.35776010113148E-09"
+        ixz="-2.23336828116859E-08"
+        iyy="1.96116049361558E-06"
+        iyz="2.91503479404394E-07"
+        izz="1.63945296212342E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_top_left.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_top_left.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="castor_top_left_joint"
+    type="continuous">
+    <origin
+      xyz="0.22447 0.15767 -0.0285"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="castor_top_left" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="castor_top_left_wheel">
+    <inertial>
+      <origin
+        xyz="-1.47742929001993E-13 -1.22388210677116E-13 -1.94289029309402E-15"
+        rpy="0 0 0" />
+      <mass
+        value="0.0265978599796833" />
+      <inertia
+        ixx="5.01261813754758E-06"
+        ixy="-2.19597541339066E-08"
+        ixz="-7.14684049245816E-22"
+        iyy="8.6137823883439E-06"
+        iyz="-1.48760161361536E-20"
+        izz="5.012484232833E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_top_left_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/castor_top_left_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="castor_top_left_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="-0.00015913 0.026096 -0.043994"
+      rpy="0 0 1.5708" />
+    <parent
+      link="castor_top_left" />
+    <child
+      link="castor_top_left_wheel" />
+    <axis
+      xyz="-0.0060976 0.99998 0" />
+  </joint>
+  <link
+    name="imu_Link">
+    <inertial>
+      <origin
+        xyz="-0.000170583314908698 1.06958168894639E-07 -0.000800201398000189"
+        rpy="0 0 0" />
+      <mass
+        value="0.000704900526624759" />
+      <inertia
+        ixx="3.83873294825756E-08"
+        ixy="1.45880047187843E-13"
+        ixz="9.69071990113878E-13"
+        iyy="1.37415970427094E-08"
+        iyz="1.59239956920075E-14"
+        izz="5.18285395906044E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/imu_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.666666666666667 0.698039215686274 0.768627450980392 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/imu_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="imu_joint"
+    type="fixed">
+    <origin
+      xyz="0.078927 0.0042078 -0.0674"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="imu_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="camera_Link">
+    <inertial>
+      <origin
+        xyz="-0.000266162391043788 7.97954171367216E-06 -0.00248463694260082"
+        rpy="0 0 0" />
+      <mass
+        value="0.00112256213787233" />
+      <inertia
+        ixx="8.67689610181408E-08"
+        ixy="-1.91590461139757E-12"
+        ixz="-2.91363135237904E-09"
+        iyy="4.64228211823816E-08"
+        iyz="-1.75641484710985E-11"
+        izz="4.21376575015443E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/camera_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/camera_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="camera_joint"
+    type="fixed">
+    <origin
+      xyz="0.22839 0.0016944 0.0464"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="camera_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="lidar_Link">
+    <inertial>
+      <origin
+        xyz="0.00676565343137614 8.15365253076517E-05 -0.00728575153148103"
+        rpy="0 0 0" />
+      <mass
+        value="1.32500692137344" />
+      <inertia
+        ixx="0.000608599300773375"
+        ixy="-9.5885684969098E-06"
+        ixz="0.000158240667029527"
+        iyy="0.000950196831316632"
+        iyz="9.62736658501962E-07"
+        izz="0.00108767494555445" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/lidar_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://myrobot_description/meshes/lidar_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lidar_joint"
+    type="fixed">
+    <origin
+      xyz="0.17873 -0.0033628 0.54265"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="lidar_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>
