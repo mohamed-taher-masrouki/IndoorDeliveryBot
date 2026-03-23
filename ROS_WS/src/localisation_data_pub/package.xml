@@ -1,10 +1,10 @@
 <?xml version="1.0"?>
 <package format="2">
-  <name>localization_data_pub</name>
+  <name>localisation_data_pub</name>
   <version>0.0.0</version>
-  <description>The localization_data_pub package</description>
+  <description>The localisation_data_pub package</description>
 
-  <maintainer email="dghimoussama.etud.ing.se@gmail.com">robot</maintainer>
+  <maintainer email="dghimoussama.etud.ing.se@gmail.com">DGHIM Oussama</maintainer>
 
 
   <license>MIT</license>
